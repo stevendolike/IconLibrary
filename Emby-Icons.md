@@ -1,6 +1,6 @@
 # Emby Icon Gallery
 
-> 更新時間：2026-12-07　｜　共 **828** 個圖標
+> 更新時間：2026-12-08　｜　共 **829** 個圖標
 
 ---
 
@@ -22,6 +22,7 @@
 | `RottenTomatoes` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/RottenTomatoes_Fresh.png" width="60" title="RottenTomatoes Fresh" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/RottenTomatoes_Rotten.png" width="60" title="RottenTomatoes Rotten" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/RottenTomatoes_PositiveAudience.png" width="60" title="RottenTomatoes PositiveAudience" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/RottenTomatoes_NegativeAudience.png" width="60" title="RottenTomatoes NegativeAudience" /> |
 | `105° Ciallo` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/105-01.png" width="60" title="105° Ciallo" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/105-02.png" width="60" title="105° Ciallo" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/105-03.png" width="60" title="105° Ciallo" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/105-04.png" width="60" title="105° Ciallo" /> |
 | `404NotFound` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/404NotFound-01.png" width="60" title="404NotFound" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/404NotFound-02.png" width="60" title="404NotFound" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/404NotFound-03.png" width="60" title="404NotFound" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/404NotFound-04.png" width="60" title="404NotFound" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/404NotFound-05.png" width="60" title="404NotFound" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/404NotFound-06.png" width="60" title="404NotFound" /> |
+| `69yun(1)[1]` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/69yun(1)[1].png" width="60" title="69yun(1)[1]" /> |
 | `9527Emby` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/9527Emby-01.png" width="60" title="9527Emby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/9527Emby-02.png" width="60" title="9527Emby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/9527Emby.png" width="60" title="9527Emby" /> |
 | `AetrixEmby` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/AetrixEmby.png" width="60" title="AetrixEmby" /> |
 | `AiEmby` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/AiEmby.png" width="60" title="AiEmby" /> |

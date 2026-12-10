@@ -1,6 +1,6 @@
 # Emby Icon Gallery
 
-> 更新時間：2026-12-09　｜　共 **829** 個圖標
+> 更新時間：2026-12-10　｜　共 **831** 個圖標
 
 ---
 
@@ -356,6 +356,7 @@
 | `YunxiEmby` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/YunxiEmby-01.png" width="60" title="YunxiEmby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/YunxiEmby-02.png" width="60" title="YunxiEmby" /> |
 | `YusenEmby` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/YusenEmby-01.png" width="60" title="YusenEmby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/YusenEmby-02.png" width="60" title="YusenEmby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/YusenEmby-03.png" width="60" title="YusenEmby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/YusenEmby.png" width="60" title="YusenEmby" /> |
 | `ZhenYing` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/ZhenYing.png" width="60" title="ZhenYing" /> |
+| `ZhixiangEmby` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/ZhixiangEmby-01.png" width="60" title="ZhixiangEmby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/ZhixiangEmby-02.png" width="60" title="ZhixiangEmby" /> |
 | `ZhouSanWan` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/ZhouSanWan-01.png" width="60" title="ZhouSanWan" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/ZhouSanWan-02.png" width="60" title="ZhouSanWan" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/ZhouSanWan-03.png" width="60" title="ZhouSanWan" /> |
 | `ZhuJiuYingHua` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/ZhuJiuYingHua-01.png" width="60" title="ZhuJiuYingHua" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/ZhuJiuYingHua-02.png" width="60" title="ZhuJiuYingHua" /> |
 | `ZhuMaYingHua` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/ZhuMaYingHua-01.png" width="60" title="ZhuMaYingHua" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/ZhuMaYingHua-02.png" width="60" title="ZhuMaYingHua" /> |

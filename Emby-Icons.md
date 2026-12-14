@@ -1,6 +1,6 @@
 # Emby Icon Gallery
 
-> 更新時間：2026-12-11　｜　共 **831** 個圖標
+> 更新時間：2026-12-14　｜　共 **833** 個圖標
 
 ---
 
@@ -234,6 +234,8 @@
 | `Nice` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NiceEmby.png" width="60" title="Nice" /> |
 | `Nijigen ErCiYuan` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NijigenEmby-01.png" width="60" title="Nijigen ErCiYuan" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NijigenEmby-02.png" width="60" title="Nijigen ErCiYuan" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NijigenEmby-03.png" width="60" title="Nijigen ErCiYuan" /> |
 | `NiuBi` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NiuBi-01.png" width="60" title="NiuBi" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NiuBi-02.png" width="60" title="NiuBi" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NiuBi-03.png" width="60" title="NiuBi" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NiuBi-04.png" width="60" title="NiuBi" /> |
+| `NONEmby` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NONEmby.png" width="60" title="NONEmby" /> |
+| `NONminiEmby` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NONminiEmby.png" width="60" title="NONminiEmby" /> |
 | `NookReel` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NookReel.png" width="60" title="NookReel" /> |
 | `NovaHelix` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NovaHelix.png" width="60" title="NovaHelix" /> |
 | `NoxEmby` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NoxEmby-01.png" width="60" title="NoxEmby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NoxEmby-02.png" width="60" title="NoxEmby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NoxEmby-03.png" width="60" title="NoxEmby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/NoxEmby-04.png" width="60" title="NoxEmby" /> |

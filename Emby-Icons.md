@@ -1,6 +1,6 @@
 # Emby Icon Gallery
 
-> 更新時間：2026-12-19　｜　共 **833** 個圖標
+> 更新時間：2026-12-20　｜　共 **834** 個圖標
 
 ---
 
@@ -335,6 +335,7 @@
 | `XiaoZhuXuan` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/XiaoZhuXuan.png" width="60" title="XiaoZhuXuan" /> |
 | `XiatianEmby` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/XiatianEmby-01.png" width="60" title="XiatianEmby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/XiatianEmby-02.png" width="60" title="XiatianEmby" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/XiatianEmby-03.png" width="60" title="XiatianEmby" /> |
 | `XiGua` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/XiGua.png" width="60" title="XiGua" /> |
+| `XingmuNova` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/XingmuNova.png" width="60" title="XingmuNova" /> |
 | `XueShan` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/XueShan-01.png" width="60" title="XueShan" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/XueShan-02.png" width="60" title="XueShan" /> |
 | `XYing XingYing` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/XYingEmby-01.png" width="60" title="XYing XingYing" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/XYingEmby-02.png" width="60" title="XYing XingYing" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/XYingEmby-03.png" width="60" title="XYing XingYing" /> |
 | `XYZ XiaoYiZi` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/xyzemby-01.png" width="60" title="XYZ XiaoYiZi" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/xyzemby-02.png" width="60" title="XYZ XiaoYiZi" /> |

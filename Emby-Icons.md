@@ -1,6 +1,6 @@
 # Emby Icon Gallery
 
-> 更新時間：2026-12-25　｜　共 **834** 個圖標
+> 更新時間：2026-12-26　｜　共 **835** 個圖標
 
 ---
 
@@ -98,6 +98,7 @@
 | `Edge` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EdgeEmby.png" width="60" title="Edge" /> |
 | `EmberEmby` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmberEmby.png" width="60" title="EmberEmby" /> |
 | `EmbyClub MaoXiong` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmbyClub-01.png" width="60" title="EmbyClub MaoXiong" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmbyClub-02.png" width="60" title="EmbyClub MaoXiong" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmbyClub-03.png" width="60" title="EmbyClub MaoXiong" /> |
+| `EmbyHub` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmbyHub.png" width="60" title="EmbyHub" /> |
 | `EmbyPlus ZhiPianRen` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmbyPlus-01.png" width="60" title="EmbyPlus ZhiPianRen" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmbyPlus-02.png" width="60" title="EmbyPlus ZhiPianRen" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmbyPlus-03.png" width="60" title="EmbyPlus ZhiPianRen" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmbyPlus-04.png" width="60" title="EmbyPlus ZhiPianRen" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmbyPlus-05.png" width="60" title="EmbyPlus ZhiPianRen" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmbyPlus-06.png" width="60" title="EmbyPlus ZhiPianRen" /> |
 | `EmbyPub ZhongDianZhan ZDZ` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/EmbyPub.png" width="60" title="EmbyPub ZhongDianZhan ZDZ" /> |
 | `emos` | <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/emos-01.png" width="60" title="emos" /> <img src="https://raw.githubusercontent.com/stevendolike/IconLibrary/main/Emby/emos-02.png" width="60" title="emos" /> |
